@@ -1,0 +1,9 @@
+matplotlib
+nbformat
+numpy
+pandas
+reportlab
+requests
+scikit-learn
+scipy
+
